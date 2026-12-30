@@ -21,7 +21,7 @@ The application is portable and ready to use—no additional software installati
 
 1. Download the program and create a folder for it along with a `/graphics` folder (that's where files will be generated).
 2. Make sure the **Discord** desktop app is running on your computer.
-3. Run **`Discord Rich Presence - Kwiatek.exe`**.
+3. Run executable file.
 4. Go to the [Discord Developer Portal](https://discord.com/developers/applications), create a new application (its name will be displayed as the game/activity title on Discord), and copy the **Application ID**.
 5. Paste the copied ID into the **Application** field *(you can click "Save default ID" so the program remembers it)*.
 6. Enter your status text, optionally add images, and choose a timer mode.
